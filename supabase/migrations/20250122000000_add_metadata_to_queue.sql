@@ -1,0 +1,1 @@
+ALTER TABLE content_queue ADD COLUMN IF NOT EXISTS metadata JSONB;

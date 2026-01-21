@@ -1,0 +1,8 @@
+{
+  "name": "Personal Marketing Engine",
+  "description": "An AI-powered internal marketing engine that generates, schedules, and improves content for indie products automatically.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
